@@ -1,3 +1,7 @@
+## What is different?
+ye idk i just add streamproof for lazer build and realtime input simulation so it simulate real click that is detected by keyoverlay software and also wooting 80he clicksound (pretty loud tbh)
+
+
 ![](assets/showcase.png)
 
 # maniac
@@ -5,6 +9,8 @@
 Autoplayer for [osu!mania](https://osu.ppy.sh/wiki/en/Game_mode/osu!mania). There are two builds: one for osu!lazer (Windows, Linux, and macOS), and one for osu!stable (Windows only).
 
 (This is a completely rewritten version of the original maniac project, which is now in the [`legacy`](https://github.com/fs-c/maniac/tree/legacy) branch.)
+
+
 
 ## Download
 
