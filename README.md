@@ -1,6 +1,8 @@
 ## What is different?
 ye idk i just add streamproof for lazer build and realtime input simulation so it simulate real click that is detected by keyoverlay software and also wooting 80he clicksound (pretty loud tbh)
 
+fyi i made this while im drunk anq d i forgot to sleep while i release hm
+
 
 ![](assets/showcase.png)
 
